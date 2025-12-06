@@ -1,0 +1,9 @@
+{
+    "require-dev": {
+        "symfony/maker-bundle": "^1.64"
+    },
+    "require": {
+        "symfony/webpack-encore-bundle": "^2.3",
+        "symfony/ux-turbo": "^2.30"
+    }
+}
